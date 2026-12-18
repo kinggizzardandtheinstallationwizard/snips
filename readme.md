@@ -7,7 +7,7 @@ files:
 * rot.c - caesar cipher
 * go/ - notes on using go and related stuff
 * iconinit.c - set wallpaper
-* mam - shortcut, open a manpage in `sam`
+* mam - shortcut, open a manpage in **sam(1)**
 * shub - shortcut script for downloading from [shithub.us](https://shithub.us)
 * cls - scroll down a bunch to "clear" a text window
 
