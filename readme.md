@@ -9,6 +9,7 @@ files:
 * iconinit.c - set wallpaper
 * mam - shortcut, open a manpage in `sam`
 * shub - shortcut script for downloading from [shithub.us](https://shithub.us)
+* cls - scroll down a bunch to "clear" a text window
 
 ## Notes
 don't forget to set your clocks, kids
